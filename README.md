@@ -49,7 +49,6 @@ modeling · scientific computing
 | **[clasificacion-riesgo-sbs](https://github.com/Frozen444/clasificacion-riesgo-sbs)** | Scraper y dashboard de las clasificaciones de riesgo publicadas por la SBS: 30 periodos semestrales desde 2012, 13 tipos de entidad y 6 clasificadoras. [Demo](https://clasificacion-riesgo-sbs.streamlit.app/) | Python · Selenium · pandas · Streamlit · Plotly |
 | **[simulador-pension-afp](https://github.com/Frozen444/simulador-pension-afp)** | Simulador de la cuenta individual de AFP a 40 años: proyección del fondo, pensión por retiro programado y efecto de las lagunas previsionales. | Python · Streamlit |
 | **[modelo-seir-dengue](https://github.com/Frozen444/modelo-seir-dengue)** | Modelo SEIR-SI de transmisión del dengue entre población humana y vector: puntos críticos, matriz jacobiana y simulación interactiva. | Python · SymPy · SciPy · Plotly · Dash |
-| **[asistencia-reconocimiento-facial](https://github.com/Frozen444/asistencia-reconocimiento-facial)** | Registro automático de asistencia por reconocimiento facial en video en tiempo real. | Python · OpenCV · MTCNN · DeepFace |
 
 ---
 
